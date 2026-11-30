@@ -1,18 +1,68 @@
-# 💫 About Me:
-👨‍💻 Software Engineer with a passion for Full-Stack Dev. Skilled in React.js, Next.js, Tailwind CSS, Redux, TypeScript, Node.js, Express, MongoDB, and PostgreSQL. 🚀
-💡 Focused on building scalable, high-performance apps that deliver seamless user experiences.
-🌐 Proficient in Agile, DevOps, and AWS, driving efficient project execution.
-🔥 Always optimizing performance to build solutions that make an impact!
+# Hi, I'm Swayam 👋
 
+Software engineer in Bengaluru. I build full-stack products, backend systems and, lately, a lot of low-latency C++. I like projects where the hard part is correctness: payments that must not double-charge, order books that must match, sync that must converge.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=swayam555&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=swayam555&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=swayam555&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+🌐 **Portfolio:** [swayam-bajpai.vercel.app](https://swayam-bajpai.vercel.app)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=swayam555&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🔭 What I've been building (2026)
+
+### Quant & systems (C++20)
+| Project | What it is |
+|---|---|
+| [**meridian**](https://github.com/swayam555/meridian) | Quant-trading platform: matching engine, ITCH feed, TCP gateway, crash-safe journal, option pricing, risk and portfolio. *Work in progress.* |
+| [**orderflow-lab**](https://github.com/swayam555/orderflow-lab) | Limit-order-book matching engine, Hawkes order-flow simulator, Almgren-Chriss / Bertsimas-Lo execution and Avellaneda-Stoikov market making |
+| [**roughvol**](https://github.com/swayam555/roughvol) | Rough Bergomi Monte Carlo pricer: hybrid scheme, variance reduction, dual-number Greeks, Levenberg-Marquardt calibration |
+
+### Mobile (React Native)
+| Project | What it is |
+|---|---|
+| [**arth**](https://github.com/swayam555/arth) | Real-time Indian market terminal with an AI portfolio copilot |
+| [**dukaan**](https://github.com/swayam555/dukaan) | Offline-first POS and khata app for kirana stores, with CRDT sync |
+| [**fixr**](https://github.com/swayam555/fixr) | Two-app home-services marketplace. *Work in progress.* |
+
+### Backend & distributed systems
+| Project | What it is |
+|---|---|
+| [**swarmcast**](https://github.com/swayam555/swarmcast) | Peer-assisted distribution for large artifacts: BitTorrent engine, worker fleet, HTTP origin fallback, live console |
+| [**paylane**](https://github.com/swayam555/paylane) | Idempotent payments, BullMQ charge worker, refunds, retries, stuck-payment recovery |
+| [**ledgerline**](https://github.com/swayam555/ledgerline) | Payment event ingestion and reconciliation: idempotent, out-of-order safe, discrepancy reports |
+| [**flarewatch**](https://github.com/swayam555/flarewatch) | Incident management: Kafka ingestion, debounced incidents, RCA-gated lifecycle, SLA escalation |
+| [**carenet**](https://github.com/swayam555/carenet) | Clinic microservices: JWT auth, outbox pattern, gRPC billing, Kafka analytics |
+| [**opsflow**](https://github.com/swayam555/opsflow) | IT ticket triage and workflow automation (Spring Boot) |
+| [**spendly**](https://github.com/swayam555/spendly) | Personal finance tracker with budgets and reports (Spring Boot) |
+
+### AI tools & desktop apps
+| Project | What it is |
+|---|---|
+| [**bolo**](https://github.com/swayam555/bolo) | Voice typing for Linux in Hindi, English and Hinglish. Offline Whisper, optional online engine |
+| [**saathi**](https://github.com/swayam555/saathi) | Real-time AI meeting copilot for Linux: live transcript, screen-aware answers, notes |
+| [**kunji**](https://github.com/swayam555/kunji) | On-screen keyboard for Linux that never steals focus and never shows up in screenshots |
+| [**claimgate**](https://github.com/swayam555/claimgate) | Insurance claim intake: extracts data from PDFs and routes each claim with an explained decision |
+| [**statemint**](https://github.com/swayam555/statemint) | Bank statement PDF reader with balance reconciliation and an optional AI mode |
+| [**logsift**](https://github.com/swayam555/logsift) | Log analyzer: groups messages, finds spikes, explains incidents |
+| [**bidbench**](https://github.com/swayam555/bidbench) | RFP desk: drafts RFPs, emails vendors, parses replies and compares bids |
+
+Older work: [FortFile](https://github.com/swayam555/FortFile), [GraphEcomX](https://github.com/swayam555/GraphEcomX), [TorrentEdge](https://github.com/swayam555/TorrentEdge), [NexRule](https://github.com/swayam555/NexRule), [GoMicroHub](https://github.com/swayam555/GoMicroHub).
+
+---
+
+## 🛠️ Tech stack
+
+**Languages:** C++20 · TypeScript · JavaScript · Java · Python · Go · SQL · Shell
+
+**Frontend & mobile:** React · Next.js · React Native · Redux · Tailwind CSS
+
+**Backend:** Node.js · Express · Spring Boot · GraphQL · gRPC · REST · WebSockets · JWT
+
+**Data & messaging:** PostgreSQL · MongoDB · SQLite · Redis · Kafka · BullMQ
+
+**Infra & tooling:** Docker · Kubernetes · Terraform · AWS · Nginx · GitHub Actions · GitLab CI · Git
+
+---
+
+## 📊 GitHub stats
+
+![Swayam's GitHub stats](https://github-readme-stats.vercel.app/api?username=swayam555&theme=dark&hide_border=true&count_private=false)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=swayam555&theme=dark&hide_border=true&layout=compact)
