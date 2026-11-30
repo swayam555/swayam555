@@ -1,39 +1,40 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Swayam Bajpai" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f172a,45:1d4ed8,100:7c3aed&text=Swayam%20Bajpai&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Fidelity%20Investments&descSize=22&descAlignY=60&animation=fadeIn" width="100%" alt="Swayam Bajpai"/>
+
+<a href="https://github.com/swayam555"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=760&height=40&lines=I+build+the+money-moving+back+ends;and+the+screens+in+front+of+them;Spring+Boot+%C2%B7+Angular+%C2%B7+Kafka+%C2%B7+AWS;Fintech+%C2%B7+Edtech+%C2%B7+Applied+AI" alt="typing"/></a>
 
 <br/>
 
-<a href="https://swayam-bajpai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-swayam--bajpai.vercel.app-38bdf8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/swayam555?tab=repositories"><img src="https://img.shields.io/badge/Repositories-70-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
-<img src="https://komarev.com/ghpvc/?username=swayam555&label=Profile+views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+<a href="https://swayam-bajpai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/swayam-bajpai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:swayambajpai333@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> <a href="https://swayam-bajpai.vercel.app"><img src="https://img.shields.io/badge/Resume-6366F1?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
 
 </div>
 
 <br/>
 
-## 👋 About
-
-I'm a software engineer in Bengaluru who builds full-stack products, backend systems and, lately, a lot of low-latency C++. I like problems where the hard part is **correctness**: payments that must never double-charge, order books that must match exactly, sync that must converge.
+## 👨‍💻 About me
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td valign="top" width="58%">
 
-**🔭 Now**<br/>
-Meridian, a C++20 quant-trading platform, plus React Native apps for Indian markets and small shops.
+I'm a **Software Development Engineer at Fidelity Investments**, working on **Plynk Invest**, a mobile-first investing app used in production. I build the fault-tolerant **Spring Boot microservices** behind it and the **Angular** screens in front of it.
+
+Before that I shipped **Marine Edge**, a full edtech platform for Merchant Navy exam prep, from the first commit of its Android app to the **Google Play** release.
+
+I like the parts of a product where being wrong is expensive: account opening, payments, exam integrity and offline sync. Outside work I build my own products end to end and I'm deeply into **Gen AI**: LLM APIs, RAG pipelines and multi-agent coding workflows.
+
+📍 Bengaluru, India &nbsp;·&nbsp; 🎓 BE, BMS Institute of Technology (2021 to 2025)
 
 </td>
-<td width="33%" valign="top">
+<td valign="top" width="42%" align="center">
 
-**🌱 Exploring**<br/>
-Market microstructure, rough volatility, CRDT sync and applied AI that stays honest about its limits.
-
-</td>
-<td width="33%" valign="top">
-
-**📫 Reach me**<br/>
-Through my <a href="https://swayam-bajpai.vercel.app">portfolio</a>, or open an issue on any repo below.
+<img src="https://img.shields.io/badge/PRODUCTION%20CODEBASES-9-7aa2f7?style=for-the-badge&labelColor=0d1117" alt="PRODUCTION CODEBASES"/><br/>
+<img src="https://img.shields.io/badge/SYSTEMS%20CALLED%20IN%20PARALLEL-7-bb9af7?style=for-the-badge&labelColor=0d1117" alt="parallel calls"/><br/>
+<img src="https://img.shields.io/badge/VERSIONED%20API%20ENDPOINTS-34-7aa2f7?style=for-the-badge&labelColor=0d1117" alt="VERSIONED API ENDPOINTS"/><br/>
+<img src="https://img.shields.io/badge/PLAY%20STORE%20BUILDS-14-bb9af7?style=for-the-badge&labelColor=0d1117" alt="PLAY STORE BUILDS"/><br/>
+<img src="https://img.shields.io/badge/UNIT%20TESTS%20%28MOBILE%29-2%2C500%2B-7aa2f7?style=for-the-badge&labelColor=0d1117" alt="UNIT TESTS (MOBILE)"/><br/>
+<img src="https://img.shields.io/badge/RELEASE%20DOWNTIME-Zero?style=for-the-badge&labelColor=0d1117" alt="release downtime"/>
 
 </td>
 </tr>
@@ -41,161 +42,104 @@ Through my <a href="https://swayam-bajpai.vercel.app">portfolio</a>, or open an 
 
 <br/>
 
-## 🚀 Featured work
+## 💼 Experience
 
-### 📈 Quant &amp; systems
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/meridian"><b>meridian</b></a><br/>
-<sub>Quant-trading platform: matching engine, ITCH feed, TCP gateway, crash-safe journal, option pricing, risk. <i>WIP</i></sub><br/>
-<img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square" alt="C++20"/>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/orderflow-lab"><b>orderflow-lab</b></a><br/>
-<sub>Limit-order-book engine, Hawkes order-flow simulator, Almgren-Chriss execution, Avellaneda-Stoikov market making</sub><br/>
-<img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square" alt="C++20"/>
+<td width="22%" valign="top"><b>Fidelity Investments</b><br/><sub>Sep 2025 to now<br/>Bengaluru</sub></td>
+<td valign="top">
+<b>Software Development Engineer, Plynk Invest (FCAT)</b><br/>
+Built a <b>low-latency account-summary API</b> that calls 7 back-office systems in parallel and still loads with partial data if one is down. Designed an <b>Accounts BFF</b> with 34 versioned endpoints and zero breaking changes. Built <b>brokerage and IRA account opening</b>: KYC fraud screening, duplicate-account prevention and an SQS pipeline with dead-letter fallback. On the Angular rebuild, 20+ lazy-loaded steps in a 60+ library Nx monorepo, real-time WebSocket quotes and WCAG 2.2 accessibility in 3 languages. Shipped <b>zero-downtime blue/green releases</b> with Terraform on AWS EKS.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/roughvol"><b>roughvol</b></a><br/>
-<sub>Rough Bergomi Monte Carlo pricer: dual-number Greeks, variance reduction, Levenberg-Marquardt calibration</sub><br/>
-<img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square" alt="C++20"/>
+<td width="22%" valign="top"><b>Marine Edge</b><br/><sub>Mar 2024 to Aug 2025<br/>Bengaluru</sub></td>
+<td valign="top">
+<b>Software Development Engineer (Intern)</b><br/>
+Built the <b>Angular Android app</b> from the first commit: 49 screens, 13 NgRx stores, 2,500+ unit tests, 14 Play Store builds. On the Next.js web platform I built quizzes, exams, analytics and admin tools across 4 role-based portals, <b>live classes on WebRTC</b> with in-browser recording, and screenshot and screen-recording protection for exams. Fixed a precision bug that took exam saves from 0% to 100%.
 </td>
-<td width="50%"></td>
+</tr>
+<tr>
+<td width="22%" valign="top"><b>APJ Academy</b><br/><sub>Aug 2023 to Feb 2024<br/>Bengaluru</sub></td>
+<td valign="top">
+<b>Frontend Developer</b><br/>
+Cut MongoDB data-retrieval latency by 25%, built responsive React and Tailwind interfaces and added real-time sync over WebSockets.
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🧰 Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,java,spring,nodejs,express,python,fastapi,tailwind,graphql&theme=dark&perline=14" alt="skills"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=kafka,redis,postgres,mongodb,sqlite,aws,kubernetes,terraform,docker,githubactions,jest,git,linux,vercel&theme=dark&perline=14" alt="skills"/>
+
+</div>
+
+<br/>
+
+## 🚀 Featured projects
+
+Products I design, build and test end to end. Every one has a full README with the problem, the architecture and honest test results.
+
+### 🏦 Fintech and payments
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/swayam555/fraudshield"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=fraudshield&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="fraudshield"/></a></td>
+<td width="50%"><a href="https://github.com/swayam555/gigpay"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=gigpay&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="gigpay"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/swayam555/paylane"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=paylane&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="paylane"/></a></td>
+<td width="50%"><a href="https://github.com/swayam555/ledgerline"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=ledgerline&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="ledgerline"/></a></td>
+</tr>
+</table>
+
+### 🛒 Platforms and distributed systems
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/swayam555/swiftkart"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=swiftkart&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="swiftkart"/></a></td>
+<td width="50%"><a href="https://github.com/swayam555/foyer"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=foyer&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="foyer"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/swayam555/swarmcast"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=swarmcast&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="swarmcast"/></a></td>
+<td width="50%"><a href="https://github.com/swayam555/flarewatch"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=flarewatch&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="flarewatch"/></a></td>
+</tr>
+</table>
+
+### 🤖 Applied AI
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/swayam555/veil"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=veil&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="veil"/></a></td>
+<td width="50%"><a href="https://github.com/swayam555/saathi"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=saathi&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="saathi"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/swayam555/bolo"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=bolo&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="bolo"/></a></td>
+<td width="50%"><a href="https://github.com/swayam555/claimgate"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=claimgate&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="claimgate"/></a></td>
 </tr>
 </table>
 
 ### 📱 Mobile
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/arth"><b>arth</b></a><br/>
-<sub>Real-time Indian market terminal with an AI portfolio copilot</sub><br/>
-<img src="https://img.shields.io/badge/React Native-61DAFB?style=flat-square" alt="React Native"/>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/dukaan"><b>dukaan</b></a><br/>
-<sub>Offline-first POS and khata app for kirana stores, with CRDT sync</sub><br/>
-<img src="https://img.shields.io/badge/React Native-61DAFB?style=flat-square" alt="React Native"/>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/fixr"><b>fixr</b></a><br/>
-<sub>Two-app home-services marketplace. <i>WIP</i></sub><br/>
-<img src="https://img.shields.io/badge/React Native-61DAFB?style=flat-square" alt="React Native"/>
-</td>
-<td width="50%"></td>
+<td width="50%"><a href="https://github.com/swayam555/arth"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=arth&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="arth"/></a></td>
+<td width="50%"><a href="https://github.com/swayam555/dukaan"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=dukaan&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7" width="100%" alt="dukaan"/></a></td>
 </tr>
 </table>
 
-### ⚙️ Backend &amp; distributed systems
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/swarmcast"><b>swarmcast</b></a><br/>
-<sub>Peer-assisted distribution of large artifacts: BitTorrent engine, worker fleet, HTTP origin fallback</sub><br/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square" alt="Node.js"/>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/paylane"><b>paylane</b></a><br/>
-<sub>Idempotent payments, BullMQ charge worker, refunds, retries, stuck-payment recovery</sub><br/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square" alt="Node.js"/>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/ledgerline"><b>ledgerline</b></a><br/>
-<sub>Payment event ingestion and reconciliation: idempotent, out-of-order safe</sub><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python"/>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/flarewatch"><b>flarewatch</b></a><br/>
-<sub>Incident management: Kafka ingestion, RCA-gated lifecycle, SLA escalation</sub><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python"/>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/carenet"><b>carenet</b></a><br/>
-<sub>Clinic microservices: JWT auth, outbox pattern, gRPC billing, Kafka analytics</sub><br/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square" alt="Java"/>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/opsflow"><b>opsflow</b></a><br/>
-<sub>IT ticket triage and workflow automation microservices</sub><br/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square" alt="Java"/>
-</td>
-</tr>
-</table>
-
-### 🤖 AI tools &amp; desktop apps
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/bolo"><b>bolo</b></a><br/>
-<sub>Voice typing for Linux in Hindi, English and Hinglish. Offline Whisper</sub><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python"/>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/saathi"><b>saathi</b></a><br/>
-<sub>Real-time AI meeting copilot: live transcript, screen-aware answers, notes</sub><br/>
-<img src="https://img.shields.io/badge/Electron-47848F?style=flat-square" alt="Electron"/>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/kunji"><b>kunji</b></a><br/>
-<sub>On-screen keyboard for Linux that never steals focus or appears in screenshots</sub><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python"/>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/claimgate"><b>claimgate</b></a><br/>
-<sub>Insurance claim intake: PDF extraction and explained routing decisions</sub><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python"/>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/statemint"><b>statemint</b></a><br/>
-<sub>Bank statement PDF reader with balance reconciliation and optional AI mode</sub><br/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square" alt="Java"/>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/swayam555/logsift"><b>logsift</b></a><br/>
-<sub>Log analyzer: groups messages, finds spikes, explains incidents</sub><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python"/>
-</td>
-</tr>
-</table>
-
-<sub>Older work: <a href="https://github.com/swayam555/FortFile">FortFile</a> · <a href="https://github.com/swayam555/GraphEcomX">GraphEcomX</a> · <a href="https://github.com/swayam555/TorrentEdge">TorrentEdge</a> · <a href="https://github.com/swayam555/NexRule">NexRule</a> · <a href="https://github.com/swayam555/GoMicroHub">GoMicroHub</a></sub>
+<div align="center"><sub>More on my <a href="https://swayam-bajpai.vercel.app">portfolio</a> · 50 projects and 30 case studies</sub></div>
 
 <br/>
 
-## 🛠️ Tech stack
-
-<table>
-<tr><td width="170"><b>Languages</b></td><td><img src="https://img.shields.io/badge/C++20-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++20"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/> <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"/></td></tr>
-<tr><td width="170"><b>Frontend & Mobile</b></td><td><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/React Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/> <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"/></td></tr>
-<tr><td width="170"><b>Backend</b></td><td><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/Spring Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/> <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL"/> <img src="https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=grpc&logoColor=white" alt="gRPC"/> <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets"/> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/></td></tr>
-<tr><td width="170"><b>Data & Messaging</b></td><td><img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/> <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/></td></tr>
-<tr><td width="170"><b>Infra & Tooling</b></td><td><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/> <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900" alt="AWS"/> <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx"/> <img src="https://img.shields.io/badge/GitHub Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/></td></tr>
-</table>
-
-<br/>
-
-## 📊 GitHub stats
+## 📈 Activity
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=swayam555&show_icons=true&theme=tokyonight&hide_border=true&count_private=false&bg_color=0b1220" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swayam555&theme=tokyonight&hide_border=true&layout=compact&bg_color=0b1220" alt="Top languages"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=swayam555&theme=tokyo-night&hide_border=true&bg_color=0b1220&area=true" alt="Contribution graph" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=swayam555&theme=tokyonight&hide_border=true&background=0d1117&ring=7aa2f7&fire=bb9af7&currStreakLabel=c0caf5" alt="Streak"/>
 
 </div>
 
-<img src="assets/footer.svg" alt="" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:7c3aed,55:1d4ed8,100:0f172a&section=footer&reversal=false" width="100%" alt=""/>
