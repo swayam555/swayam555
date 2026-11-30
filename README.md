@@ -1,47 +1,46 @@
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,50:1e3a8a,100:7c3aed&text=Swayam%20Bajpai&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Software%20Engineer%20%40%20Fidelity%20Investments&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Swayam Bajpai"/>
-</p>
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=620&height=34&lines=Shipping%20Plynk%20Invest%20at%20Fidelity;Spring%20Boot%20services%20that%20move%20real%20money;Kafka%20pipelines%20%C2%B7%20blue/green%20on%20AWS%20EKS;Fraud%20engines%20and%20payment%20rails%20on%20weekends" alt="What I do"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0d1117,55:172554,100:312e81&text=Swayam%20Bajpai&fontColor=e6edf3&fontSize=46&fontAlign=50&fontAlignY=42&desc=Software%20Engineer%20%C2%B7%20Fidelity%20Investments%20%C2%B7%20Bengaluru&descSize=16&descAlign=50&descAlignY=72" width="100%" alt="Swayam Bajpai, Software Engineer at Fidelity Investments"/>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/swayam-bajpai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://swayam-bajpai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:swayambajpai333@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://swayam-bajpai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-24292f?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:swayambajpai333@gmail.com"><img src="https://img.shields.io/badge/Email-4338ca?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-### ⚡ About me
+## About
 
-I write the code behind **Plynk Invest** at **Fidelity Investments**: the Angular app people invest with, and the Spring Boot services that actually move their money. Deploys go blue/green on AWS EKS, so nobody notices when we ship.
+I'm a software engineer at **Fidelity Investments** in Bengaluru. I work on **Plynk Invest**, Fidelity's investing app for people who are just getting started.
 
-- 🏦 **Now:** Fidelity. Angular, Spring Boot microservices, Kafka, SQS, Terraform, AWS EKS
-- 📱 **Before:** Marine Edge. Took an Android app with 49 screens and 2,500+ tests to the Play Store 14 times, plus a Next.js platform with live WebRTC classes
-- 🧪 **After hours:** fraud engines, payment ledgers, flash-sale waiting rooms and offline AI tools, each one tested end to end
-- 📍 Bengaluru
+My work covers both ends of the product. On the front end, I'm part of the team rebuilding the app in **Angular**. On the back end, I write **Spring Boot** microservices that talk to each other over **Kafka** and **SQS**. We ship them to **AWS EKS** with Terraform, using blue/green deploys, so a release never takes the app down.
 
-### 🛠️ Stack
+## Before Fidelity
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,java,spring,nodejs,python&perline=8" alt="Angular, React, Next.js, TypeScript, Java, Spring, Node.js, Python"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=kafka,redis,postgres,mongodb,aws,kubernetes,terraform,docker&perline=8" alt="Kafka, Redis, PostgreSQL, MongoDB, AWS, Kubernetes, Terraform, Docker"/>
+I spent about a year and a half at **Marine Edge**, an edtech startup. I built most of their Android app in Angular and Ionic: 49 screens, covered by more than 2,500 tests, released to the Play Store 14 times. I also worked on their Next.js website and on live classes that ran over WebRTC.
+
+During college I did frontend work at **APJ Academy**, building in React. There I cut our MongoDB query times by about a quarter.
+
+## Side projects
+
+Outside work, I like building the hard parts of products I use every day: a fraud check that runs before a UPI payment goes through, a waiting room that keeps a flash sale fair, a ledger that lets gig workers get paid for work they've already done. Each project comes with tests and a README that explains how it works and what broke along the way.
+
+Lately I've been learning to build dependable products on top of LLMs. Veil and Bolo below came out of that.
+
+<p>
+<a href="https://github.com/swayam555/fraudshield"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=fraudshield&theme=github_dark&border_color=30363d&bg_color=0d1117" width="49%" align="top" alt="fraudshield"/></a>
+<a href="https://github.com/swayam555/gigpay"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=gigpay&theme=github_dark&border_color=30363d&bg_color=0d1117" width="49%" align="top" alt="gigpay"/></a>
+</p>
+<p>
+<a href="https://github.com/swayam555/foyer"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=foyer&theme=github_dark&border_color=30363d&bg_color=0d1117" width="49%" align="top" alt="foyer"/></a>
+<a href="https://github.com/swayam555/swiftkart"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=swiftkart&theme=github_dark&border_color=30363d&bg_color=0d1117" width="49%" align="top" alt="swiftkart"/></a>
+</p>
+<p>
+<a href="https://github.com/swayam555/veil"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=veil&theme=github_dark&border_color=30363d&bg_color=0d1117" width="49%" align="top" alt="veil"/></a>
+<a href="https://github.com/swayam555/bolo"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=bolo&theme=github_dark&border_color=30363d&bg_color=0d1117" width="49%" align="top" alt="bolo"/></a>
 </p>
 
-### 🚀 Things I've built
+## Tools I use
 
-<p align="center">
-<a href="https://github.com/swayam555/fraudshield"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=fraudshield&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee" width="49%" alt="fraudshield"/></a>
-<a href="https://github.com/swayam555/gigpay"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=gigpay&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee" width="49%" alt="gigpay"/></a>
-</p>
-<p align="center">
-<a href="https://github.com/swayam555/foyer"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=foyer&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee" width="49%" alt="foyer"/></a>
-<a href="https://github.com/swayam555/veil"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=veil&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee" width="49%" alt="veil"/></a>
-</p>
-<p align="center">
-<a href="https://github.com/swayam555/swiftkart"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=swiftkart&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee" width="49%" alt="swiftkart"/></a>
-<a href="https://github.com/swayam555/bolo"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=bolo&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee" width="49%" alt="bolo"/></a>
-</p>
+<img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,java,spring,nodejs,python,kafka,redis,postgres,mongodb,aws,kubernetes,terraform,docker&perline=16" alt="Angular, React, Next.js, TypeScript, Java, Spring, Node.js, Python, Kafka, Redis, PostgreSQL, MongoDB, AWS, Kubernetes, Terraform, Docker"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:0f172a,50:1e3a8a,100:7c3aed&section=footer" width="100%" alt=""/>
+## Get in touch
+
+I'm always happy to talk about fintech, back ends that need to stay up, or a good Angular problem. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/swayam-bajpai) or [email](mailto:swayambajpai333@gmail.com).
