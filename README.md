@@ -1,46 +1,18 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0d1117,55:172554,100:312e81&text=Swayam%20Bajpai&fontColor=e6edf3&fontSize=46&fontAlign=50&fontAlignY=42&desc=Software%20Engineer%20%C2%B7%20Fidelity%20Investments%20%C2%B7%20Bengaluru&descSize=16&descAlign=50&descAlignY=72" width="100%" alt="Swayam Bajpai, Software Engineer at Fidelity Investments"/>
+# 💫 About Me:
+👨‍💻 Software Engineer with a passion for Full-Stack Dev. Skilled in React.js, Next.js, Tailwind CSS, Redux, TypeScript, Node.js, Express, MongoDB, and PostgreSQL. 🚀
+💡 Focused on building scalable, high-performance apps that deliver seamless user experiences.
+🌐 Proficient in Agile, DevOps, and AWS, driving efficient project execution.
+🔥 Always optimizing performance to build solutions that make an impact!
 
-<p align="center">
-<a href="https://www.linkedin.com/in/swayam-bajpai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://swayam-bajpai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-24292f?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:swayambajpai333@gmail.com"><img src="https://img.shields.io/badge/Email-4338ca?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
 
-## About
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=swayam555&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=swayam555&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=swayam555&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-I'm a software engineer at **Fidelity Investments** in Bengaluru. I work on **Plynk Invest**, Fidelity's investing app for people who are just getting started.
+---
+[![](https://visitcount.itsvg.in/api?id=swayam555&icon=0&color=0)](https://visitcount.itsvg.in)
 
-My work covers both ends of the product. On the front end, I'm part of the team rebuilding the app in **Angular**. On the back end, I write **Spring Boot** microservices that talk to each other over **Kafka** and **SQS**. We ship them to **AWS EKS** with Terraform, using blue/green deploys, so a release never takes the app down.
-
-## Before Fidelity
-
-I spent about a year and a half at **Marine Edge**, an edtech startup. I built most of their Android app in Angular and Ionic: 49 screens, covered by more than 2,500 tests, released to the Play Store 14 times. I also worked on their Next.js website and on live classes that ran over WebRTC.
-
-During college I did frontend work at **APJ Academy**, building in React. There I cut our MongoDB query times by about a quarter.
-
-## Side projects
-
-Outside work, I like building the hard parts of products I use every day: a fraud check that runs before a UPI payment goes through, a waiting room that keeps a flash sale fair, a ledger that lets gig workers get paid for work they've already done. Each project comes with tests and a README that explains how it works and what broke along the way.
-
-Lately I've been learning to build dependable products on top of LLMs. Veil and Bolo below came out of that.
-
-<p>
-<a href="https://github.com/swayam555/fraudshield"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=fraudshield&theme=github_dark&border_color=30363d&bg_color=0d1117" width="49%" align="top" alt="fraudshield"/></a>
-<a href="https://github.com/swayam555/gigpay"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=gigpay&theme=github_dark&border_color=30363d&bg_color=0d1117" width="49%" align="top" alt="gigpay"/></a>
-</p>
-<p>
-<a href="https://github.com/swayam555/foyer"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=foyer&theme=github_dark&border_color=30363d&bg_color=0d1117" width="49%" align="top" alt="foyer"/></a>
-<a href="https://github.com/swayam555/swiftkart"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=swiftkart&theme=github_dark&border_color=30363d&bg_color=0d1117" width="49%" align="top" alt="swiftkart"/></a>
-</p>
-<p>
-<a href="https://github.com/swayam555/veil"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=veil&theme=github_dark&border_color=30363d&bg_color=0d1117" width="49%" align="top" alt="veil"/></a>
-<a href="https://github.com/swayam555/bolo"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=swayam555&repo=bolo&theme=github_dark&border_color=30363d&bg_color=0d1117" width="49%" align="top" alt="bolo"/></a>
-</p>
-
-## Tools I use
-
-<img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,java,spring,nodejs,python,kafka,redis,postgres,mongodb,aws,kubernetes,terraform,docker&perline=16" alt="Angular, React, Next.js, TypeScript, Java, Spring, Node.js, Python, Kafka, Redis, PostgreSQL, MongoDB, AWS, Kubernetes, Terraform, Docker"/>
-
-## Get in touch
-
-I'm always happy to talk about fintech, back ends that need to stay up, or a good Angular problem. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/swayam-bajpai) or [email](mailto:swayambajpai333@gmail.com).
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
