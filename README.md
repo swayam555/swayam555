@@ -1,67 +1,27 @@
-<p align="center">
-<img src="./assets/hero.svg" width="100%" alt="Swayam Bajpai, software engineer at Fidelity Investments"/>
-</p>
+## Hi, I'm Swayam 👋
 
-<p align="center">
-<a href="https://swayam-bajpai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/swayam-bajpai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:swayambajpai333@gmail.com"><img src="https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://komarev.com/ghpvc/?username=swayam555&style=for-the-badge&color=0891b2&label=VISITORS" alt="Visitors"/>
-</p>
+I'm a software engineer at **Fidelity Investments** in Bengaluru. I work on **Plynk Invest**, Fidelity's investing app for first-time investors. I build its Angular front end and the Spring Boot services behind it.
 
-<br/>
+Before Fidelity, I spent about a year and a half at **Marine Edge**, building their Android app and web platform for students. I started out doing frontend work at **APJ Academy**.
 
-<img src="./assets/sec-values.svg" width="100%" alt="What I care about"/>
-<img src="./assets/values.svg" width="100%" alt="Correct under failure, fast where it counts, usable by everyone"/>
+Outside work I build side projects, mostly payments and backend systems, and lately some small AI tools.
 
-<br/><br/>
+- 🔭 **Working on:** Angular, Spring Boot microservices, Kafka and AWS at Fidelity
+- 🌱 **Learning:** building real products with LLMs
+- 💬 **Ask me about:** Angular, Java/Spring, event-driven back ends
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/swayam-bajpai) · [Email](mailto:swayambajpai333@gmail.com) · [Portfolio](https://swayam-bajpai.vercel.app)
 
-<img src="./assets/sec-journey.svg" width="100%" alt="Journey"/>
-<img src="./assets/timeline.svg" width="100%" alt="APJ Academy 2023, Marine Edge 2024 to 2025, Fidelity Investments 2025 to now"/>
+### Tech I use
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=angular,react,ts,java,spring,nodejs,python,kafka,redis,postgres,mongodb,aws,docker,kubernetes&perline=14" alt="Angular, React, TypeScript, Java, Spring, Node.js, Python, Kafka, Redis, PostgreSQL, MongoDB, AWS, Docker, Kubernetes"/>
 
-<img src="./assets/sec-flow.svg" width="100%" alt="How I think about back ends"/>
-<img src="./assets/flow.svg" width="100%" alt="One request fans out to seven systems; one is down and the page still renders"/>
+### Some things I've built
 
-<br/><br/>
-
-<img src="./assets/sec-stack.svg" width="100%" alt="Toolbox"/>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,java,spring,nodejs,python,fastapi,tailwind&perline=10" alt="Languages and frameworks"/>
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=kafka,redis,postgres,mongodb,aws,kubernetes,terraform,docker,githubactions,linux&perline=10" alt="Infrastructure"/>
-</p>
-
-<br/>
-
-<img src="./assets/sec-built.svg" width="100%" alt="Things I've built"/>
-
-<p align="center">
-<a href="https://github.com/swayam555/fraudshield"><img src="./assets/card-fraudshield.svg" width="32%" alt="fraudshield"/></a>
-<a href="https://github.com/swayam555/gigpay"><img src="./assets/card-gigpay.svg" width="32%" alt="gigpay"/></a>
-<a href="https://github.com/swayam555/paylane"><img src="./assets/card-paylane.svg" width="32%" alt="paylane"/></a>
-</p>
-<p align="center">
-<a href="https://github.com/swayam555/swiftkart"><img src="./assets/card-swiftkart.svg" width="32%" alt="swiftkart"/></a>
-<a href="https://github.com/swayam555/foyer"><img src="./assets/card-foyer.svg" width="32%" alt="foyer"/></a>
-<a href="https://github.com/swayam555/swarmcast"><img src="./assets/card-swarmcast.svg" width="32%" alt="swarmcast"/></a>
-</p>
-<p align="center">
-<a href="https://github.com/swayam555/veil"><img src="./assets/card-veil.svg" width="32%" alt="veil"/></a>
-<a href="https://github.com/swayam555/saathi"><img src="./assets/card-saathi.svg" width="32%" alt="saathi"/></a>
-<a href="https://github.com/swayam555/bolo"><img src="./assets/card-bolo.svg" width="32%" alt="bolo"/></a>
-</p>
-<p align="center">
-<a href="https://github.com/swayam555/arth"><img src="./assets/card-arth.svg" width="32%" alt="arth"/></a>
-<a href="https://github.com/swayam555/dukaan"><img src="./assets/card-dukaan.svg" width="32%" alt="dukaan"/></a>
-<a href="https://github.com/swayam555/flarewatch"><img src="./assets/card-flarewatch.svg" width="32%" alt="flarewatch"/></a>
-</p>
-
-<br/>
-
-
-<p align="center">
-<a href="mailto:swayambajpai333@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Got a hard problem? Let's talk."/></a>
-</p>
+| Project | What it is |
+|---|---|
+| [fraudshield](https://github.com/swayam555/fraudshield) | Checks UPI payments for fraud before the money moves |
+| [gigpay](https://github.com/swayam555/gigpay) | Lets gig workers get paid for work they've already done, instead of waiting for payday |
+| [swiftkart](https://github.com/swayam555/swiftkart) | Back end for a 10-minute grocery delivery app |
+| [foyer](https://github.com/swayam555/foyer) | A fair waiting room for flash sales, so the site doesn't crash and bots don't win |
+| [veil](https://github.com/swayam555/veil) | Hides customer data before it's sent to an AI model |
+| [bolo](https://github.com/swayam555/bolo) | Offline voice typing for Linux that understands Hinglish |
